@@ -1,5 +1,5 @@
 #!name=毒奶特供精简版(2026年12月12日更新)
-# 精简版（基于 limbopro 原版）：移除与去广告无关的 MITM 域名（OpenAI/新闻站/大学/CloudFront 通配等），脚本仍走作者服务器自动更新。
+# 精简版（基于 limbopro 原版）：移除与去广告无关的 MITM 域名（OpenAI/新闻站/大学/CloudFront 通配等），脚本仍走作者服务器自动更新；已并入作者去广告分流，无需再手动配置规则集。
 #!desc=毒奶去网页广告计划用户脚本 For Quantumult X & Surge & Shadowrocket & Loon & Stash & 油猴 ；1.新增页面右下角导航；2.通过 JavaScript 移除特定网站网页广告 —— 搜索引擎（Bing/Google）广告及内容农场结果清除/低端影视/欧乐影院/iyf爱壹帆/哔滴影视/Pornhub/Javbus/Supjav/Jable(支持抓取M3U8链接)/MissAv/91porn(支持视频下载)/hitomi/紳士漫畫/禁漫天堂/等视频&ACG&小说&漫画网站上的弹窗广告&视频广告&Gif图片广告等，保持网页清爽干净无打扰！ P.S. 欢迎提交issue
 
 #! \\ You Can Change The World With Code.
@@ -10,6 +10,10 @@
 #!提交反馈: https://github.com/limbopro/Adblock4limbo/issues
 #! // Done Is Better Than Perfect.
 
+
+[Rule]
+# 去广告分流（作者 Adblock4limbo_surge.list，自动更新）：拦截脚本删不掉的视频广告域名，Pornhub/91Porn/韩剧TV 需配合此分流
+RULE-SET,https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adblock4limbo_surge.list,REJECT
 
 [URL Rewrite]
 
